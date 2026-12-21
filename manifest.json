@@ -1,0 +1,21 @@
+{
+  "name": "همیار — دستیار روزانه فارسی",
+  "short_name": "همیار",
+  "description": "دستیار روزانه هوشمند و راست‌چین با تقویم، آب‌وهوا، بوکمارک، یادداشت، کارها و اوقات شرعی",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "fa",
+  "background_color": "#0B1220",
+  "theme_color": "#0B9E96",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
